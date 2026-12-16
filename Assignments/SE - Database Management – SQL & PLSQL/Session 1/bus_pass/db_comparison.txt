@@ -1,6 +1,0 @@
-Database   | Licence                         | Needs a server (yes or no) | One real use
-MySQL      | Free Community edition, GPL     | Yes                        | Storing posts and users for WordPress websites
-PostgreSQL | Free, open-source licence       | Yes                        | Handling map and location data using PostGIS
-Oracle     | Paid, with limited free version | Yes                        | Managing customer accounts and transactions in banks
-SQLite     | Public domain, free for all     | No                         | Saving app data locally on mobile phones
-
